@@ -6,3 +6,4 @@ JavaScript's prototypal inheritance has always been a bit of a brain-bender, wit
 - http://jsclass.jcoglan.com/
 - http://prototypejs.org/
 - http://code.google.com/p/base2/
+- http://coffeescript.org/
