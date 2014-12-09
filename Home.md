@@ -8,3 +8,8 @@ JavaScript's prototypal inheritance has always been a bit of a brain-bender, wit
 - http://prototypejs.org/
 - http://code.google.com/p/base2/
 - http://coffeescript.org/
+
+
+Article
+
+- http://www.htmlgoodies.com/html5/javascript/extending-javascript-objects-in-the-classical-inheritance-style.html#fbid=WAdITr0vObr
