@@ -8,7 +8,7 @@ JavaScript's prototypal inheritance has always been a bit of a brain-bender, wit
 - http://prototypejs.org/
 - http://code.google.com/p/base2/
 - http://coffeescript.org/
-
+- https://github.com/nodeonly/xtend
 
 Article
 
